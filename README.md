@@ -30,7 +30,7 @@ The dataset includes information about:
 - Lot size, construction year, and renovations
 - Geographic location and waterfront status
 
-**Data Source:** [King County House Sales — GeoDa Data and Lab](https://geodacenter.github.io/data-and-lab/KingCounty-HouseSales2015/)
+**Data Source:** [King County House Sales : GeoDa Data and Lab](https://geodacenter.github.io/data-and-lab/KingCounty-HouseSales2015/)
 
 The original dataset is stored locally in `data/kc_house_data_original.csv` and excluded from Git version control.
 
@@ -119,11 +119,11 @@ The exported HTML report can be viewed without executing Python code.
 
 ## Course and Learning Resources
 
-- [MIS 5470 — Practical Computing for Data Analytics](https://pcda.misken.org/)
-- [Professor Mark Isken — Oakland University](https://www.oakland.edu/business/faculty-staff-directory/mark-isken/)
-- [Exploratory Data Analysis with Python — Course Module](https://pcda.misken.org/modules/10_eda_python)
-- [Git and GitHub — Course Module](https://pcda.misken.org/modules/git_intro)
-- [King County House Sales Dataset — GeoDa](https://geodacenter.github.io/data-and-lab/KingCounty-HouseSales2015/)
+- [MIS 5470 : Practical Computing for Data Analytics](https://pcda.misken.org/)
+- [Professor Mark Isken : Oakland University](https://www.oakland.edu/business/faculty-staff-directory/mark-isken/)
+- [Exploratory Data Analysis with Python : Course Module](https://pcda.misken.org/modules/10_eda_python)
+- [Git and GitHub : Course Module](https://pcda.misken.org/modules/git_intro)
+- [King County House Sales Dataset : GeoDa](https://geodacenter.github.io/data-and-lab/KingCounty-HouseSales2015/)
 
 ## Author
 
